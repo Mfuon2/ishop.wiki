@@ -12,4 +12,4 @@ To enable sending Push Notifications through APNs, you need:
 
 You create both in the Apple Developer Member Center.
 
-[Reference HERE](https://www.google.com/url?sa=D&q=https%3A%2F%2Fdeveloper.apple.com%2Faccount)
+[Reference HERE](https://developer.apple.com/membercenter/index.action)
